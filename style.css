@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081426;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #101f38;
+    border-bottom: 2px solid #00d9ff;
+}
+
+header h1 {
+    color: #00d9ff;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background: #152641;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #081426, #12385b);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d1e5f5;
+}
+
+button {
+    background: #00d9ff;
+    color: #081426;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: white;
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #00d9ff;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #152641;
+    padding: 30px;
+    border: 1px solid #244969;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #00d9ff;
+}
+
+.card h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.tips {
+    background: #152641;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.tips p {
+    padding: 12px;
+    color: #d1e5f5;
+}
+
+.quiz {
+    background: #152641;
+    padding: 35px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.quiz h3 {
+    line-height: 1.5;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#options button {
+    width: 100%;
+    max-width: 350px;
+}
+
+#result {
+    color: #00d9ff;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #101f38;
+    padding: 25px;
+    color: #a9bdce;
+}
+
+@media(max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+}
